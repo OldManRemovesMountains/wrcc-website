@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> WRCC </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/template.css">
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header>
+      <div class="container">
+ 	  <a href="index.html" class="logo"></a>
+	  <ul>
+	    <li><a href ="who-we-are.html">Who We Are</a></li>
+	    <li><a href ="what-we-do.html">What We Do</a></li>
+	   <!-- <li><a href ="resources.html">Resources</a></li>-->
+	    <li><a href ="news.html">News</a></li>
+	   <!-- <li><a href ="events-calendar.html">Events Calendar</a></li> -->
+	    <li><a href ="contact-us.html">Contact Us</a></li>
+	  </ul>
+	</div>
+    </header>
+
+<!-- NEWS FEED -->
+<main>
+  <div class="container">
+    <h2>Latest News & Statements</h2>
+        <article>
+      <h3>
+        <a href="articles/stand-with-cuba.html">Stand with Cuba, Fight Imperialism at Home</a>
+      </h3>
+      <p>
+	
+This October, I traveled to Cuba with the Mariposa Brigade, a group of activists and labour organizers from across Canada, to bring much-needed medical supplies and other aid to the Cuban people suffering under a comprehensive US blockade designed to cripple the economy. Since this was my first time visiting Cuba, I didn’t know what to expect beforehand. On the one hand, I had heard all about the social achievements of the Cuban revolution: the virtual elimination of homelessness, the highest literacy rates in Latin America, and a world-class healthcare system that has sent doctors to impoverished nations around the world and developed a vaccine against lung cancer, revolutionary treatments for Alzheimer’s disease, and multiple COVID-19 vaccines - all while being one of the most intensely sanctioned countries in the world. On the other hand, I knew the island is in dire straights: on top of the multiple invasion and coup attempts and more than 60 years of economic embargo by the US, the last decade has seen over 200 targeted measures by the first Trump administration specifically designed to cripple the crucial state sector economy (almost none of which were lifted by Biden), an increased mortality rate from the COVID-19 pandemic, and comprehensive fuel blockade that has been in place since December 2025. 
+        <a href="articles/stand-with-cuba.html"><strong> [...] </strong></a>
+      </p>
+    </article>
+  </div>
+</main>
+      
+        <!-- FOOTER -->
+        <footer>
+      <div class="container">
+	  <ul>
+	  <li><p>&copy; 2026 Waterloo Region Community Coalition</p></li>
+	 <!-- <li><a href="credits.html">Credits</a></li> -->
+	  </ul>
+	  <ul>
+     <li> <a href="https://www.instagram.com/communitycoalitionwr/"><img src="media/socials/instagram.png" height=50></a></li>
+     <li> <a href="mailto:wrcommunitycoalition@gmail.com"><img src="media/socials/mail.png" height=25 style="transform: translateY(-1px);"></a></li>
+     </ul>
+    </div>
+  </footer>
+  </body>
+</html>
